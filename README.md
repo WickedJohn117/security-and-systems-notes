@@ -32,6 +32,8 @@ Rather than relying on passive tutorials or walkthroughs, I document core operat
   
 * [Shell Variables](./01-linux-fundamentals/shell-variables.md) — Setting and quoting variables, local vs. exported (`export`) environment scope, command substitution (`$(...)`), and reading input with `read`.
 
+* [Data Manipulation](01-linux-fundamentals/data-manipulation.md) — Base conversions, character translation/deletion (`tr`), stream slicing (`head`), and shell pipeline discipline.
+
 ---
 ## 🛠️ Core Toolchain & Platforms
 
